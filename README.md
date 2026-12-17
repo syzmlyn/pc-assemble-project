@@ -27,7 +27,7 @@ A personal computer consists of several essential hardware components, each serv
 | **RAM (Random Access Memory)** | Temporarily stores data used by active processes. |
 | **GPU (Graphics Processing Unit)** | Handles graphics processing and rendering. |
 | **Storage (SSD / HDD)** | Stores the operating system, applications and files. |
-| **PSU (Power Supply Unit)** | Supplies electrical power to the computer system. |
+| **Power Supply** | Supplies electrical power to the computer system. |
 | **CPU Cooler** | Helps regulate the CPU's operating temperature. |
 | **PC Case** | Houses and protects the internal hardware components. |
 
@@ -50,7 +50,7 @@ This section documents the practical procedures involved in disassembling and re
 
 ### 5.1 Initial Setup and Preparation
 
-[INSERT IMAGE HERE]
+![PC Assembly Process](assets/assembly/01-preparation.jpg)
 
 *Figure 1: Initial setup before the disassembly process.*
 
