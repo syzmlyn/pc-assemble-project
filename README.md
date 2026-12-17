@@ -87,13 +87,9 @@ After completing the reassembly process, system verification was conducted to ev
 The verification process included:
 
 - Initial power-on and boot process.
-- BIOS hardware recognition.
 - Operating system startup.
 - Basic hardware functionality.
 
-[INSERT IMAGE HERE]
-
-*Figure 7: Evidence of the completed system verification.*
 
 ## 07. Challenges & Solutions
 
@@ -109,14 +105,6 @@ Throughout the project, our team encountered several challenges during the disas
 Through this project, I gained practical exposure to computer hardware and the process of integrating individual components into a functional computer system.
 
 Furthermore, this hands-on experience provided us with an opportunity to apply our theoretical knowledge of hardware through practical activities, further enhancing our understanding. This was complemented by a quiz session at the end of the lesson, which allowed us to reinforce what we had learned.
-
-## 09. References
-
-The following resources were referred to for additional information regarding computer hardware and its respective functions.
-
-- [Insert reference 1]
-- [Insert reference 2]
-- [Insert reference 3]
 
 ---
 
