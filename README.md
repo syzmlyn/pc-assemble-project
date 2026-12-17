@@ -50,7 +50,7 @@ This section documents the practical procedures involved in disassembling and re
 
 ### 5.1 Initial Setup and Preparation
 
-![PC Assembly Process](assets/assembly/01-preparation.jpg)
+![Initial Setup](assets/assembly/01-initial-setup.jpg)
 
 *Figure 1: Initial setup before the disassembly process.*
 
