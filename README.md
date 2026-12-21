@@ -44,15 +44,6 @@ Some important compatibility considerations include:
 - **Motherboard and PC Case:** Compatible motherboard form factor and case dimensions.
 - **Cooling System:** Suitable cooling capacity and physical clearance.
 
-## 05. PC Disassembly & Reassembly Process
-
-This section documents the practical procedures involved in disassembling and reassembling the personal computer, supported by photographs captured throughout the activity.
-
-### 5.1 Initial Setup and Preparation
-
-![Initial Setup](assets/assembly/01-initial-setup.jpg)
-
-*Figure 1: Initial setup before the disassembly process.*
 
 ## 05. PC Disassembly & Reassembly Process
 
@@ -95,7 +86,7 @@ The verification process included:
 - Basic hardware functionality.
 
 
-## 07. Challenges & Solutions
+## 06. Challenges & Solutions
 
 Throughout the project, our team encountered several challenges during the disassembly and reassembly processes. The following table highlights the challenges and solutions implemented to overcome them.
 
@@ -104,7 +95,7 @@ Throughout the project, our team encountered several challenges during the disas
 | **Reassembling the components without proper guidance.** | We referred to the video recordings and photographs captured during the disassembly process to ensure that every connection and component placement was correct and restored to its original position. |
 | **Limited hands-on experience, which slowed down the disassembly process.** | Each team member was given an opportunity to handle the screwdriver and remove the components. This allowed us to become more familiar with the process, making the reassembly stage faster and smoother. |
 
-## 08. Learning Outcomes & Reflection
+## 07. Learning Outcomes & Reflection
 
 Through this project, I gained practical exposure to computer hardware and the process of integrating individual components into a functional computer system.
 
