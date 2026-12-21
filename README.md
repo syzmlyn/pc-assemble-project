@@ -80,7 +80,37 @@ This section documents the practical procedures involved in disassembling and re
 
 *Figure 6: Completed PC assembly.*
 
-## 06. System Verification
+## 06. System Verification## 05. PC Disassembly & Reassembly Process
+
+This section documents the practical procedures involved in disassembling and reassembling the personal computer, supported by photographs captured throughout the activity.
+
+### 5.1 Initial Setup and Preparation
+
+![PC Component Overview](assets/assembly/pc_component_overview.jpg)
+
+*Figure 1: Overview of the computer hardware components before disassembly.*
+
+### 5.2 Hardware Components Identification
+
+![RAM Stick](assets/assembly/RAM_stick.jpg)
+
+*Figure 2: Identification of the RAM module.*
+
+![Disassembled PC Components](assets/assembly/pc_component_disassembled.jpg)
+
+*Figure 3: Computer hardware components after disassembly.*
+
+### 5.3 Reassembly Process
+
+![Reinstalling Cooling Fan](assets/assembly/re_installing_the_cooling_fan.jpg)
+
+*Figure 4: Reinstalling the CPU cooling fan during the reassembly process.*
+
+### 5.4 Troubleshooting
+
+![Troubleshooting](assets/assembly/troubleshoot.jpg)
+
+*Figure 5: Troubleshooting during the PC assembly activity.*
 
 After completing the reassembly process, system verification was conducted to evaluate the computer's functionality.
 
