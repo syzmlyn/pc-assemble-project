@@ -54,33 +54,7 @@ This section documents the practical procedures involved in disassembling and re
 
 *Figure 1: Initial setup before the disassembly process.*
 
-### 5.2 Disassembly Process
-
-[INSERT IMAGE HERE]
-
-*Figure 2: Removal of the internal hardware components.*
-
-[INSERT IMAGE HERE]
-
-*Figure 3: Components after disassembly.*
-
-### 5.3 Reassembly Process
-
-[INSERT IMAGE HERE]
-
-*Figure 4: Reinstallation of the hardware components.*
-
-[INSERT IMAGE HERE]
-
-*Figure 5: Reconnecting the internal components and cables.*
-
-### 5.4 Final Assembly
-
-[INSERT IMAGE HERE]
-
-*Figure 6: Completed PC assembly.*
-
-## 06. System Verification## 05. PC Disassembly & Reassembly Process
+## 05. PC Disassembly & Reassembly Process
 
 This section documents the practical procedures involved in disassembling and reassembling the personal computer, supported by photographs captured throughout the activity.
 
